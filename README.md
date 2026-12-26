@@ -4,10 +4,6 @@
 
 <p><a href="https://maouhoub.com/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/maouhoubreda/">LinkedIn ↗</a> &nbsp; · &nbsp; <a href="https://maouhoub.com/insights/">Writing ↗</a></p>
 
-<h2>Selected work</h2>
-
-<p><a href="https://maouhoub.com/work/b2b-marketing-operations/"><img src="art/operations.png" alt="MEDIAGENIX. From an event to sales follow-up." width="49%"></a> <a href="https://maouhoub.com/work/marketing-campaign-delivery/"><img src="art/campaigns.png" alt="BraveGroupe. From a brief to a campaign." width="49%"></a></p>
-
 <h2>Field notes</h2>
 
 <ul>
