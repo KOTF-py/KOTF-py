@@ -6,7 +6,7 @@ I look at what companies are working on and how buyers describe the problems the
 
 I build marketing tools for prospect research and SEO.
 
-- Account Brief brings together company news and hiring activity to help me decide which accounts to prioritise.
+- [Account Brief](https://github.com/KOTF-py/account-brief) brings together company news and hiring activity to help me decide which accounts to prioritise.
 - [Content Intelligence](https://github.com/KOTF-py/content-intelligence) shows which searches a page ranks for and what it still needs to cover.
 
 <p><a href="https://maouhoub.com/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/maouhoubreda/">LinkedIn ↗</a> &nbsp; · &nbsp; <a href="https://maouhoub.com/insights/">Writing ↗</a></p>
