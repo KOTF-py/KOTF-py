@@ -1,3 +1,5 @@
+<p><a href="https://maouhoub.com/"><img src="art/portfolio.png" alt="B2B Marketing. Growth · GTM · Inbound" width="100%"></a></p>
+
 ## Tools I use for marketing
 
 **[Account Brief](https://github.com/KOTF-py/account-brief)** helps me decide which companies to research before a campaign. I can check the original announcement or job posting behind each suggestion. [Watch the Microsoft demo](https://maouhoub.com/assets/projects/account-brief.mp4)
